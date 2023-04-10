@@ -6,7 +6,12 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 Os Alunos busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
-O software, a ser implementado, deve monitorar a o controle de pedidos, Falta de gerenciamento nas compras .
+O software, a ser implementado, deve monitorar a o controle de pedidos, Falta de gerenciamento nas compras.
 
+## 1.3 Visão geral
 
- 
+Este documento descreve os detalhes sobre as características do software Hamburgueria a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+
+#  2. Posição
+
+## 2.1 Oportunidade de Negócios
