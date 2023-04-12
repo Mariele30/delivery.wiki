@@ -15,8 +15,7 @@ Este documento descreve os detalhes sobre as características do software Hambur
 #  2. Posição
 
 ## 2.1 Oportunidade de Negócios
- Alta Demanda de pedidos acabam gerando um alto descontrole no atendimento . 
- Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delivery possuem uma grande dificuldade para gerenciar seus pedidos. Que na maioria as vezes é controlado de forma manual ou gera um retrabalho.
+  Com Alta Demanda de pedidos acabam gerando um alto descontrole no atendimento . Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delivery possuem uma grande dificuldade para gerenciar seus pedidos. Que na maioria as vezes é controlado de forma manual ou gera um retrabalho.
 
 ##  2.2 Instrução do problema
 
@@ -24,6 +23,15 @@ Este documento descreve os detalhes sobre as características do software Hambur
 | --- | --- |
 | que afeta | Dono , Clientes
 | cujo impacto é |  Perda de cliente , Pedidos Não Anotados, Pedidos Duplicados
-| e uma boa solução seria| Realizar pedidos e Analisar Pedidos                                                |
+| e uma boa solução seria| Realizar pedidos e Analisar Pedidos 
 
+## 2.3 Instrução de posição do produto 
+
+| Pará  |o corpo docente e responsável                                            
+| --- | --- |
+| That | 
+|o(a) |  
+| That| 
+| diferente fazer| 
+| nosso produto| 
 
