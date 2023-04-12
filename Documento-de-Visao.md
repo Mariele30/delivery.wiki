@@ -6,7 +6,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 Os Alunos busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
-O software, a ser implementado, deve monitorar a o controle de pedidos, Falta de gerenciamento nas compras.
+O software, a ser implementado, deve monitorar a o controle de pedidos, Falta de gerenciamento dos pedidos.
 
 ## 1.3 Visão geral
 
@@ -23,15 +23,41 @@ Este documento descreve os detalhes sobre as características do software Hambur
 | --- | --- |
 | que afeta | Dono , Clientes
 | cujo impacto é |  Perda de cliente , Pedidos Não Anotados, Pedidos Duplicados
-| e uma boa solução seria| Realizar pedidos e Analisar Pedidos 
+| e uma boa solução seria| Analisar Pedidos e fazer acompanhamento do status do pedido
+
 
 ## 2.3 Instrução de posição do produto 
 
 | Pará  |o corpo docente e responsável                                            
 | --- | --- |
-| That | 
-|o(a) |  
-| That| 
-| diferente fazer| 
-| nosso produto| 
+| That | O Dono necessitar de uma ferramenta para faltar de controles do pedidos 
+|o(a) |  X Burgue é aplicação web
+| That| Fazer o autocontrole    
+| diferente fazer| método tradicional feito manualmente e do aplicativo Acadêmico dos alunos
+| nosso produto| é um alternativa gratuita e funcional para o problema existente.
+
+# 3 Descrições da parte interessada e do usuário
+
+## 3.1 Resumo da parte interessada
+
+| Nome     | Descrição     |Responsabilidade
+| :---               |     :---:            |                ---: |
+| Equipe de desenvolvimento    |    Sr.Burguer   | Necessidade de controles do pedidos    |
+|Equipe de Hamburgueria |  Instituto IFPI Campus Angical     |  Desenvolvimento e gerenciar do pedidos feito manualmente                          |
+| Cliente  |  Clientela Da Cidade de Angical do Piaui    | Disponibilizar o acompanhamento do status do Pedidos  |  
+
+ 
+# 3.2 Principais necessidades da parte interessada  
+
+ Necessidade | Prioridade| Interesses |Solução atual| Solução proposta|
+| :---       |     :---: |          ---: |---:      |---:            |
+| Gerir  | Alta| Manter o controle diário de entrada/saída dos pedidos  |git status | git status| git status    |
+| git diff   | Alta  | git diff      | git diff  | git diff   |              |
+
+
+
+
+
+
+
 
