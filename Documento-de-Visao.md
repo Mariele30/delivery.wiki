@@ -32,8 +32,8 @@ Este documento descreve os detalhes sobre as características do software Hambur
 | --- | --- |
 | That | O Dono necessitar de uma ferramenta para faltar de controles do pedidos 
 |o(a) |  X Burgue é aplicação web
-| That| Fazer o autocontrole    
-| diferente fazer| método tradicional feito manualmente e do aplicativo Acadêmico dos alunos
+| That| Fazer o autocontrole de gerenciamento de estoque guardado    
+| diferente fazer| método tradicional feito manualmente e do aplicativo .
 | nosso produto| é um alternativa gratuita e funcional para o problema existente.
 
 # 3 Descrições da parte interessada e do usuário
