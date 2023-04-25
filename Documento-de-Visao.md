@@ -51,8 +51,8 @@ Este documento descreve os detalhes sobre as características do software Hambur
 
  Necessidade | Prioridade| Interesses |Solução atual| Solução proposta|
 | :---       |     :---: |          ---: |---:      |---:            |
-| Gerir  | Alta| Manter o controle diário de entrada/saída dos pedidos  |git status | git status| git status    |
-| git diff   | Alta  | git diff      | git diff  | git diff   |              |
+| Gerir Pedidos  | Alta| Manter o controle diário de entrada/saída dos pedidos  | Os registros manual, os pedidos são anotados em um caderno e posteriormente , somados e calculados para determina o valor total do caixa| Uma solução proposta para manter o controle diário de entrada e saída de pedidos é o uso de um sistema de gestão de restaurantes baseado em nuvem, que permite a integração de diferentes funções, como registro de pedidos, gerenciamento de estoque e faturamento. Este sistema poderia ser acessado através de um aplicativo ou plataforma web, o que tornaria o registro e gerenciamento dos pedidos mais simples e acessível em qualquer dispositivo | git status    |
+Notificar os responsáveis.| Alta  | Inconsistência na qualidade    | Se a qualidade do serviço varia muito de uma visita para outra, isso pode afetar a reputação da hamburgueria e fazer com os clientes não voltem | Seria o uso de ingredientes de alta qualidade e orgânicos, o que pode ajudar a melhorar a consistência na qualidade dos alimentos. Os proprietários da hamburgueria também poderiam considerar a criação de um sistema de controle de qualidade rigoroso, com testes frequentes de sabor e textura, para garantir que os alimentos sejam consistentemente de alta qualidade   |              |
 
 
 
