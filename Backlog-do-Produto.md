@@ -9,6 +9,3 @@
 | US05 | Como Dono de uma hamburgueria, quero poder rastrear a satisfação dos clientes para identificar áreas de melhoria e garantir a qualidade do atendimento|
 | US06| Como cliente de uma hamburgueria, quero ter uma experiência agradável em um ambiente limpo e aconchegante enquanto desfruto de uma refeição.|
 
-Planejamento da Liberação
-
-Release 01 - Visualizar do pedidos do clientes
