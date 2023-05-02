@@ -9,8 +9,22 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 Ator | Descrição
 -- | --
-Proprietário | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos
-Cliente| O aluno irá registrar sua entrada e saída e poderá consultar seus dados
-Atendente| O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída
+Proprietário | O proprietário ira gerenciar estoque e pedidos.
+Cliente| O cliente fica  por avaliar o atendimento 
+Atendente| O Atendente está responsável pelo relatórios financeiros 
+
+## 2.2 Descrições de Casos de Uso
+
+
+
+Caso de Uso | Descrição
+-- | --
+UC01 - Gerenciar Estoque | Pode gerenciar o estoque de ingredientes.
+UC02 - Gerenciar Pedidos| Monitorar os pedidos em tempo real para garantir que seus clientes recebam os pedidos
+UC03 - Atende as Necessidades do cliente | O atendente pode responde perguntas e dar sugestões para cliente.
+UC04 -Ver status do pedido| O cliente pode acompanhar o status do seu pedido.
+UC05 - Dar feedback sobre pedido| O cliente pode dar feedback sobre a qualidade da comida e atendimento .
+UC06 - Gerar Relatórios  Financeiros |   Mostrar todas entradas e saídas do caixa .
+UC07 - Preparar pedidos| O atendente recebe o pedido do cliente e o registra no sistema da hambugueria.
 
 
