@@ -5,3 +5,12 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto
 
 ## 2.1 Atores de Casos de Uso
+
+
+Ator | Descrição
+-- | --
+Proprietário | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos
+Cliente| O aluno irá registrar sua entrada e saída e poderá consultar seus dados
+Atendente| O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída
+
+
